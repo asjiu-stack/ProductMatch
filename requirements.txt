@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+open-clip-torch
+faiss-cpu
+sentence-transformers
+scikit-learn
+Pillow
+tqdm
