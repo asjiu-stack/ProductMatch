@@ -1,4 +1,9 @@
-# ProductMatch
+<p align="center">
+  <img src="./assets/portfolio-cover.svg" alt="ProductMatch 프로젝트 표지" width="100%" />
+</p>
+
+<p align="center"><strong>상품 제목과 이미지 임베딩을 결합해 같은 상품을 검색하는 실험.</strong></p>
+<p align="center">Python · MiniLM · CLIP · FAISS</p>
 
 상품 제목과 이미지를 각각 임베딩으로 변환해 같은 상품을 검색하는 실험입니다. 텍스트와 이미지 유사도를 결합했을 때의 검증 성능을 비교합니다.
 

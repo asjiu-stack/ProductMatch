@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="ProductMatch project cover">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#172b46"/><stop offset="1" stop-color="#151a26"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8ecbff" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect x="710" width="490" height="260" fill="url(#grid)"/>
+  <path d="M56 47 H85" stroke="#8ecbff" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="98" y="52" fill="#8ecbff" font-size="13" font-weight="700" letter-spacing="2.1">PERSONAL 04 / MULTIMODAL AI</text>
+    <text x="54" y="139" fill="#f8f8fa" font-size="66" font-weight="700" letter-spacing="-2.5">ProductMatch</text>
+    <text x="57" y="187" fill="#d4d9e3" font-size="22">Text + image product matching</text>
+  </g>
+  <g transform="translate(811 9)" color="#8ecbff" fill="none" stroke="#8ecbff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="38" width="144" height="140" rx="15"/>
+      <path d="M43 151 82 105 112 133 139 94 153 151 Z" opacity=".65"/>
+      <circle cx="65" cy="73" r="10"/>
+      <rect x="148" y="84" width="146" height="136" rx="15" fill="#172b46"/>
+      <path d="M170 116 H268 M170 139 H248 M170 162 H266 M170 185 H222"/>
+      <circle cx="147" cy="91" r="6" fill="currentColor"/>
+    </g>
+  <path d="M56 226 H290" stroke="#8ecbff" stroke-opacity=".45"/>
+</svg>
